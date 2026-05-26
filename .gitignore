@@ -1,0 +1,18 @@
+# Theos build artifacts
+.theos/
+packages/
+obj/
+
+# macOS
+.DS_Store
+
+# Debug logs
+syslog.txt
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+
+# Claude Code
+.claude/

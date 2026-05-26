@@ -1,0 +1,9 @@
+Package: com.liam.notesaudio26
+Name: NotesAudio26
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Description: Redesigns the audio recording player in the stock Notes app to match the iOS 26 style, with a rounded card, a Play pill that expands into transport controls, and a live progress timer.
+Maintainer: Liam
+Author: Liam
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
